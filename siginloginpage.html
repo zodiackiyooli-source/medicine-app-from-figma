@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Boggaaga</title>
+  <link rel="stylesheet" href="siginloginpage.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="card">
+      <h1 class="brand">Ku Soo Dhawoow</h1>
+      <p class="lead">Geli email iyo password-kaaga si aad u gasho.</p>
+
+      <form class="auth-form" action="#" method="post">
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="tusaale@tusaale.com" required>
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input type="password" name="password" placeholder="••••••••" minlength="6" required>
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Log In</button>
+          <a class="link" href="signup.html">Ma lihid account? Sign up</a>
+        </div>
+      </form>
+
+      <footer class="small">By: Boggaaga • © <span id="year"></span></footer>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
